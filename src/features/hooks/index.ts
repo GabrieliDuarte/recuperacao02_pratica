@@ -1,6 +1,5 @@
-
 import { useQuery } from "@tanstack/react-query";
-import { getPersonagemList } from "../services";
+import { getPersonagemList } from "../services/index";
 
 export function usePersonagem() {
   return useQuery({

@@ -1,5 +1,5 @@
-import PersonagemCard from "../components/Cards";
-import { usePersonagem } from "../hooks";
+import PersonagemCard from "../components/Cards/index";
+import { usePersonagem } from "../hooks/index";
 
 export default function PersonagemPage() {
   const { data } = usePersonagem();
