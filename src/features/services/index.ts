@@ -1,7 +1,7 @@
-import api from "../features/api";
-import type { PersonagemListResponse } from "../types";
+import api from "../api";
+import type { Personagem } from "../types";
 
-export async function getPersonagemList(): Promise<PersonagemListResponse> {
-  const response = await api.get<PersonagemListResponse>("/people?limit=151");
+export async function getPersonagemList(): Promise<Personagem[]> {
+  const response = await api.get<Personagem[]>("/people");
   return response.data;
 }
