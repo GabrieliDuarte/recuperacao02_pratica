@@ -1,5 +1,5 @@
 import api from "../api";
-import type { Personagem } from "../types";
+import { Personagem}  from  "../types/index";
 
 export async function getPersonagemList(): Promise<Personagem[]> {
   const response = await api.get<Personagem[]>("/people");
