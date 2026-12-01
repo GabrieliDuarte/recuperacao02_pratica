@@ -1,7 +1,10 @@
 export interface Personagem {
-    name: string;
-    url: string;
-  }
+  name: string;
+  height: string;
+  gender: string;
+  url: string;
+}
+
   
   export interface PersonagemListResponse {
     count: number;
